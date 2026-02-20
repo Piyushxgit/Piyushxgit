@@ -24,9 +24,6 @@ I don’t just build projects — I build systems that are **meant to grow**.
 **Spam Detection Model**  
 Email spam classification model built using TensorFlow. Focused on practical ML implementation and real-world data handling.
 
-**Online Auction Platform**  
-Full-stack auction system built with Java. Implemented both frontend and backend, including a **real-time bidding system**.
-
 ---
 
 ## 🌐 Also Experienced In
