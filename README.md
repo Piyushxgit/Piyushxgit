@@ -10,7 +10,7 @@ I build **scalable systems**, **performance-driven APIs**, and **practical machi
 
 - **Machine Learning:** TensorFlow  
 - **Backend Development:** Django & FastAPI  
-- **Databases:** PostgreSQL  
+- **Databases:** MySQL  
 - Scalable, production-ready architectures  
 - Performance-first API design  
 - Clean and efficient implementations  
@@ -23,6 +23,12 @@ I don’t just build projects — I build systems that are **meant to grow**.
 
 **Spam Detection Model**  
 Email spam classification model built using TensorFlow. Focused on practical ML implementation and real-world data handling.
+
+**AI-Based-Smart-Traffic-Monitoring-and-Violation-Detection-System**
+Developed an end-to-end, software-defined traffic enforcement system using Python, YOLOv8, and
+OpenCV. The system replaces expensive radar hardware with deep learning and spatial geometry
+to autonomously detect speeding, wrong-way driving, overloading, and safety violations in real-time,
+complete with ALPR (EasyOCR), data logging, and a live Streamlit dashboard.
 
 ---
 
